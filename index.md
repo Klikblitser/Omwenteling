@@ -53,11 +53,11 @@ Een burgerberaad is een groep inwoners, geloot uit de hele gemeente, die zich sa
 
 ### Loting naast verkiezingen
 
-Verkiezingen belonen zichtbaarheid; met [loting](https://www.omwenteling.com/kleroterion.html) voegen we daar een tweede vorm van legitimiteit aan toe, gebaseerd op representatie in plaats van populariteit.
+Verkiezingen belonen zichtbaarheid; met [LOTING](https://www.omwenteling.com/kleroterion.html) voegen we daar een tweede vorm van legitimiteit aan toe, gebaseerd op representatie in plaats van populariteit.
 
 ### Waarom dit in Velsen gebeurt
 
-Via Stichting De Omwenteling bouwen we in [Velsen](https://omwenteling.com/velsen.html) aan een burgerberaad met een eigen mandaatstructuur en statutair fundament. Het fundament van de organisatie staat met o.a. eisen  en grondslagen beschreven in het [handvest voor de epistemische democratie](https://omwenteling.com/handvest.html) en in het kort nog eens in het [betoog voor de filosofie achter ons initiatief](http://www.omwenteling.com/omwenteling-demo.html).
+Via Stichting De Omwenteling bouwen we in [VELSEN](https://omwenteling.com/velsen.html) aan een burgerberaad met een eigen mandaatstructuur en statutair fundament. Het fundament van de organisatie staat met o.a. eisen  en grondslagen beschreven in het [HANDVEST](https://omwenteling.com/handvest.html) en in het kort nog eens in het [MANIFEST](http://www.omwenteling.com/omwenteling-demo.html).
 
 ## Informatiebijeenkomsten & workshops
 
@@ -81,7 +81,7 @@ Het hoofddoel van dit principe is het creëren van een mini-samenleving of een d
 
 Aan de hand van voorbeelden zoals het burgerberaad in Oost-België (Ostbelgien) en de Connecticut Citizens' Assembly laten we zien hoe beraadslaging in de praktijk tot breed gedragen besluiten leidt.
 
-#### Andere participatiemiddelen
+#### Andere participatiemiddelenbetoog voor de filosofie achter ons i
 
 Naast het burgerberaad bespreken we ook het burgerinitiatief en het uitdaagrecht — bestaande instrumenten in de Velsense verordeningen waar je nu al gebruik van kunt maken.
 
@@ -122,4 +122,4 @@ Interesse om aan te sluiten bij een informatiebijeenkomst of workshop? <a class=
 
 ### Blijf op de hoogte
 
-Lees meer over het [de filosofie achter ons initiatief](http://www.omwenteling.com/omwenteling-demo.html) of over het loting-principe op de [projectpagina voor BURGERBERADEN](https://www.omwenteling.com/kleroterion.html) van Stichtin de Omwenteling.
+Lees meer over het [MANIFEST](http://www.omwenteling.com/omwenteling-demo.html) of over het loting-principe op de projectpagina voor [BURGERBERADEN](https://www.omwenteling.com/kleroterion.html) van Stichtin de Omwenteling.
