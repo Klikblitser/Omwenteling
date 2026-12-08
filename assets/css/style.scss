@@ -203,7 +203,7 @@ header .title a:focus-visible {
 header .title .title-o {
   height: 1.8em;          /* ≈ kapitaalhoogte van Fraunces */
   width: auto;
-  vertical-align: -0.1em;
+  vertical-align: 0.1em;
   transition: transform 3s ease;
   /* Eenmalige draai bij het laden van elke pagina. Precies 360 graden,
      zodat het eindpunt samenvalt met de ruststand en er aan het eind
