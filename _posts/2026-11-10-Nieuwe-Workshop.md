@@ -17,4 +17,4 @@ Hoe werkt de gemeente? Wanneer mag je inspreken, wat is het uitdaagrecht en wat 
 
 Voor de connectie met de praktijk in Velsen willen we graag vrijwilligers, actieve inwoners en eigenwijze Velsenaren betrekken bij de leergang. Iedereen die zich herkend in deze beschrijving, of al kwartier- of Stadmaker is, is van harte welkom!
 
-**Indien men ons en andere aangeloten inwoners in gesprek wil kan dat [hier](https://signal.group/#CjQKIFAEulSj-Gr2xEi_qXG-qk6NKbBL5hIRIarE7AoksKITEhBSjWzntnkDXcDCFyg_DDpK)**
+**Indien u met ons en andere aangeloten inwoners in gesprek wil kan dat [hier](https://signal.group/#CjQKIFAEulSj-Gr2xEi_qXG-qk6NKbBL5hIRIarE7AoksKITEhBSjWzntnkDXcDCFyg_DDpK)**
